@@ -11,7 +11,6 @@ El trabajo consiste en transformar el modelo de datos desnormalizado en un esque
 - **Consultas, filtros y ordenamientos (`SELECT`, `WHERE`, `DISTINCT`, `ORDER BY`):** Recuperacion de registros con seleccion de columnas, alias (`AS`), valores unicos (`DISTINCT`), condiciones lógicas (`AND`), busqueda por patrones (`LIKE`), comprobacion de nulos (`IS NULL`) y ordenamiento ascendente (`ASC`) y descendente (`DESC`).
 - **Actualizacion y eliminacion de datos (`UPDATE`, `DELETE`):** Modificacion controlada de fechas reales de devolucion y kilometrajes de vehiculos, y eliminacion puntual de registros en `Siniestros` manteniendo la coherencia del modelo.
 
-## Objetivo del Repositorio
 
-Servir como respaldo y guia practica de implementacion SQL y manipulacion de datos sobre un modelo relacional normalizado en 3FN listo para ejecutarse y verificarse en un motor SQL.
-```[cite: 11]
+
+<img width="273" height="90" alt="13" src="https://github.com/user-attachments/assets/5556a000-b895-4cbc-88ab-a63ace790a0e" />
